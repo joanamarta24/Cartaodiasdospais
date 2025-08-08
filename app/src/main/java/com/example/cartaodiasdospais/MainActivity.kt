@@ -2,7 +2,7 @@ package com.senai.myapplication
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
-import androidx.activity.R
+import androidx.activity.compose.R
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.Image
@@ -42,21 +42,8 @@ class MainActivity : ComponentActivity() {
         setContent {
             CartaodiasdospaisTheme {
                 Box{
-                    Image(painter = painterResource(R.dra.)
-
-                Column(
-                    modifier = Modifier
-                        .fillMaxSize(),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.SpaceAround
-                ) {
-                    Titulo("Titulo")
-                    Mensagem("oii minha linda, como vc tá? eu n to bem")
-                    Assinatura("Assinatura")
+                    Image(painter = painterResource(R.dr))
                 }
-
-            }
-
             }
 
         }
@@ -66,16 +53,19 @@ class MainActivity : ComponentActivity() {
 
 
 @Composable
-fun Titulo(titulo:String){
-    Text("Titulo",
-        fontSize= 60.sp,
+fun Titulo(titulo: String) {
+    Text(
+        titulo,
+        fontSize = 60.sp,
         fontWeight = FontWeight.Bold
     )
 }
+
 @Composable
-fun Mensagem(mensagem:String){
-    Text("Mensagem",
-        fontSize= 80.sp,
+fun Mensagem(mensagem: String) {
+    Text(
+        mensagem,
+        fontSize = 80.sp,
         lineHeight = 85.sp,
         letterSpacing = 2.sp,
         fontWeight = FontWeight.Bold
@@ -83,10 +73,11 @@ fun Mensagem(mensagem:String){
 }
 
 @Composable
-fun Assinatura(assinatura:String){
-    Text("Assinatura",
+fun Assinatura(assinatura: String) {
+    Text(
+        assinatura,
         textAlign = TextAlign.End,
-        fontSize= 20.sp,
+        fontSize = 20.sp,
 
         )
 }
